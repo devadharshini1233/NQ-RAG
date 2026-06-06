@@ -1,0 +1,8 @@
+google-generativeai
+pymilvus[milvus_lite]
+sentence-transformers
+numpy
+streamlit
+torch
+torchvision
+python-dotenv
